@@ -22,7 +22,7 @@ import android.app.Activity;
 import android.content.Context;
 import androidx.annotation.NonNull;
 import io.flutter.embedding.engine.plugins.activity.ActivityPluginBinding;
-import io.flutter.plugin.common.PluginRegistry.Registrar;
+// import io.flutter.plugin.common.PluginRegistry.Registrar;
 import io.flutter.embedding.engine.plugins.FlutterPlugin;
 import io.flutter.embedding.engine.plugins.activity.ActivityAware;
 
@@ -41,21 +41,21 @@ public class FlutterSound
 	}
 
 
-	/**
-	 * Plugin registration.
-	 */
-	public static void registerWith ( Registrar registrar )
-	{
-		if (registrar.activity() == null) {
-			return;
-		}
-		//reg = registrar;
-		Flauto.androidContext = registrar.context ();
-		Flauto.androidActivity = registrar.activity ();
+	// /**
+	//  * Plugin registration.
+	//  */
+	// public static void registerWith ( Registrar registrar )
+	// {
+	// 	if (registrar.activity() == null) {
+	// 		return;
+	// 	}
+	// 	//reg = registrar;
+	// 	Flauto.androidContext = registrar.context ();
+	// 	Flauto.androidActivity = registrar.activity ();
 
-		FlutterSoundPlayerManager.attachFlautoPlayer ( Flauto.androidContext, registrar.messenger () );
-		FlutterSoundRecorderManager.attachFlautoRecorder ( Flauto.androidContext, registrar.messenger ()  );
-	}
+	// 	FlutterSoundPlayerManager.attachFlautoPlayer ( Flauto.androidContext, registrar.messenger () );
+	// 	FlutterSoundRecorderManager.attachFlautoRecorder ( Flauto.androidContext, registrar.messenger ()  );
+	// }
 
 
 	@Override
