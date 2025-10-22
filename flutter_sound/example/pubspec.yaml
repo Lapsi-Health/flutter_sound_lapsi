@@ -21,16 +21,7 @@ dependencies:
   flutter:
     sdk: flutter
 
-# ============================================================================
-# The following instructions are just for developing/debugging Flutter Sound
-# Do not put them in a real App
-#  flutter_sound_platform_interface: 9.2.13
-#    path: ../../flutter_sound_platform_interface # flutter_sound_platform_interface Dir
-#  flutter_sound_web: 9.2.13
-#    path: ../../flutter_sound_web # flutter_sound_web Dir
-  flutter_sound: ^9.2.13
-#    path: ../ # Flutter Sound Dir
-# ============================================================================
+  taudio: ^10.0.0
 
 
   cupertino_icons: ^1.0.2
